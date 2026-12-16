@@ -1,4 +1,5 @@
 import { FiArrowUpRight, FiDownload } from 'react-icons/fi';
+import CertificationTitle from './CertificationTitle';
 import { useTranslation } from 'react-i18next';
 import {
   certificationIds,
@@ -131,7 +132,7 @@ const Cv = ({ id }: { id: string }) => {
                 <ul className="cv-plain-list">
                   {certificationIds.map((item) => (
                     <li key={item}>
-                      <strong>{t(`evidence.certifications.${item}.title`)}</strong>
+                      <CertificationTitle id={item} />
                       <span>{t(`evidence.certifications.${item}.issuer`)}</span>
                     </li>
                   ))}

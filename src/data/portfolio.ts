@@ -65,21 +65,21 @@ export const experienceItems: ExperienceItem[] = [
 export type ToolboxGroup = { id: 'backend' | 'frontend' | 'data' | 'tools'; items: string[] };
 
 export const strengthIds = ['frontend', 'backend', 'cloud'] as const;
-export const certificationIds = ['python', 'softwareDesign', 'cpp', 'english'] as const;
+export const certificationIds = ['oracleDb', 'oracleJava', 'python', 'softwareDesign', 'cpp', 'english'] as const;
 
 /** Dated roles kept on the CV record itself; recognitions are listed separately as awards. */
 export const cvRecordItems = experienceItems.filter((item) => item.kind !== 'recognition');
 export const cvAwardItems = experienceItems.filter((item) => item.kind === 'recognition');
 
 /**
- * Mirrors the published PDF at `public/Yassir-Amrani-CV.pdf` verbatim.
+ * Core skills from the published CV.
  * Where the PDF and the older site copy disagree, these CV-scoped values follow the PDF.
  */
 export const cvToolbox: ToolboxGroup[] = [
-  { id: 'backend', items: ['Java SE 17', 'Jakarta EE', 'Spring Boot', 'Node.js', 'PHP', 'Laravel'] },
-  { id: 'frontend', items: ['JavaScript', 'MERN Stack'] },
-  { id: 'data', items: ['Python', 'TensorFlow'] },
-  { id: 'tools', items: ['PostgreSQL', 'Prisma ORM', 'Git', 'JIRA'] },
+  { id: 'backend', items: ['Java SE 17', 'Jakarta EE', 'Spring Boot', 'Node.js', 'PHP', 'Laravel', 'Python', 'FastAPI'] },
+  { id: 'frontend', items: ['JavaScript', 'TypeScript', 'Angular', 'React', 'MERN Stack'] },
+  { id: 'data', items: ['TensorFlow', 'NLP', 'Coqui TTS'] },
+  { id: 'tools', items: ['Oracle Database', 'MySQL', 'PostgreSQL', 'MongoDB', 'Supabase', 'Prisma ORM', 'Git', 'Jira'] },
 ];
 
 export const cvEducation = ['engineering', 'prepa', 'bac'] as const;

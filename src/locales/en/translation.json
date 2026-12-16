@@ -27,7 +27,7 @@
   "evidence": {
     "title": "Engineering evidence", "intro": "The working areas and selected credentials that support the project record.", "strengthsTitle": "Working areas", "certificationsTitle": "Selected credentials",
     "strengths": { "frontend": { "title": "Frontend systems", "description": "React, TypeScript, responsive interfaces, and accessible interaction." }, "backend": { "title": "Backend services", "description": "Python, FastAPI, Node.js, API design, and PostgreSQL." }, "cloud": { "title": "Delivery & cloud", "description": "Docker, AWS, Supabase, Vercel, and deployment workflows." } },
-    "certifications": { "python": { "title": "Using Python to Access Web Data", "issuer": "University of Michigan · 2025" }, "softwareDesign": { "title": "Software Design and Project Management", "issuer": "Hong Kong University of Science and Technology · 2025" }, "cpp": { "title": "Object-Oriented Programming in C++", "issuer": "École Polytechnique Fédérale de Lausanne · 2025" }, "english": { "title": "EF SET English Certificate — C2 Proficient", "issuer": "EF SET · 2022" } }
+    "certifications": { "oracleDb": {"title": "Oracle Database Administration 2019 Certified Professional", "issuer": "Oracle · December 2026"}, "oracleJava": {"title": "Oracle Certified Professional: Java SE 17 Developer", "issuer": "Oracle · October 2026"}, "python": { "title": "Using Python to Access Web Data", "issuer": "University of Michigan · 2025" }, "softwareDesign": { "title": "Software Design and Project Management", "issuer": "Hong Kong University of Science and Technology · 2025" }, "cpp": { "title": "Object-Oriented Programming in C++", "issuer": "École Polytechnique Fédérale de Lausanne · 2025" }, "english": { "title": "EF SET English Certificate — C2 Proficient", "issuer": "EF SET · 2022" } }
   },
   "cv": {
     "title": "Résumé",
@@ -39,7 +39,7 @@
     "location": "Tangier, Morocco",
     "role": "Computer Science & Networks Engineering Student",
     "profileTitle": "Profile",
-    "summary": "Second-year computer science and networks engineering student, focused on software development and artificial intelligence. Looking for a position in which to apply my technical skills while developing teamwork and organisational judgement.",
+    "summary": "Final-year computer science and networks engineering student at EMSI Tangier, certified by Oracle in Java SE 17 development and database administration. I’m looking for a final-year software engineering internship in Morocco.",
     "skillsTitle": "Core skills",
     "experienceTitle": "Experience & leadership",
     "educationTitle": "Education",
