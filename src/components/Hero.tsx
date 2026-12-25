@@ -1,5 +1,4 @@
-import { FiArrowRight, FiGithub, FiLinkedin, FiMail } from 'react-icons/fi';
-import { useTranslation } from 'react-i18next';
+import { FiArrowRight, FiGithub, FiMail } from 'react-icons/fi';
 import './Hero.css';
 
 interface HeroProps {
@@ -7,52 +6,45 @@ interface HeroProps {
 }
 
 const Hero = ({ id }: HeroProps) => {
-  const { t } = useTranslation();
-
   return (
     <section id={id} className="hero section">
       <div className="container">
         <div className="hero-layout">
+          
           <div className="hero-content">
-            <h2 className="hero-subtitle animate-fade-in" style={{ animationDelay: '0.1s' }}>
-              {t('hero.greeting')}
-            </h2>
-            <h1 className="hero-title animate-fade-in" style={{ animationDelay: '0.2s' }}>
-              Yassir Amrani
-              <br />
-              <span className="gradient-text">{t('hero.role')}</span>
+            <h1 className="hero-title animate-fade-up" style={{ animationDelay: '0.1s' }}>
+              Engineering robust systems & intelligent applications.
             </h1>
-            <p className="hero-description animate-fade-in" style={{ animationDelay: '0.3s' }}>
-              {t('hero.description')}
-            </p>
-            <div className="hero-cta animate-fade-in" style={{ animationDelay: '0.4s' }}>
-              <a href="#projects" className="btn btn-primary">
-                {t('hero.cta')} <FiArrowRight className="btn-icon" />
-              </a>
-              <div className="hero-socials">
-                <a href="https://github.com/yassiramrani" target="_blank" rel="noopener noreferrer" aria-label="Github">
-                  <FiGithub size={24} />
+            
+            <div className="hero-bottom-row">
+              <p className="hero-description animate-fade-up" style={{ animationDelay: '0.2s' }}>
+                4th-year engineering student building scalable web architectures and AI integrations—from voice synthesis engines to resilient cloud infrastructures.
+              </p>
+              
+              <div className="hero-actions animate-fade-up" style={{ animationDelay: '0.3s' }}>
+                <a href="#projects" className="btn btn-primary">
+                  View Selected Work <FiArrowRight className="btn-icon" />
                 </a>
-                <a href="https://www.linkedin.com/in/yaamrani/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-                  <FiLinkedin size={24} />
-                </a>
-                <a href="mailto:amraniyassir04@gmail.com" aria-label="Email">
-                  <FiMail size={24} />
-                </a>
+                
+                <div className="hero-links">
+                  <a href="https://github.com/yassiramrani" target="_blank" rel="noopener noreferrer" className="text-link">
+                    GitHub <FiGithub />
+                  </a>
+                  <a href="mailto:amraniyassir04@gmail.com" className="text-link">
+                    Email Me <FiMail />
+                  </a>
+                </div>
               </div>
             </div>
           </div>
-          
-          <div className="hero-image-wrapper animate-fade-in" style={{ animationDelay: '0.5s' }}>
-            <div className="hero-image-glow"></div>
+
+          <div className="hero-image-wrapper animate-fade-up" style={{ animationDelay: '0.4s' }}>
             <img src="/me.jpeg" alt="Yassir Amrani" className="hero-image" />
+            <div className="hero-image-backdrop"></div>
           </div>
+
         </div>
       </div>
-      
-      {/* Decorative Elements */}
-      <div className="hero-glow hero-glow-1"></div>
-      <div className="hero-glow hero-glow-2"></div>
     </section>
   );
 };

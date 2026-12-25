@@ -11,7 +11,7 @@ import "./index.css";
 function App() {
   const { i18n } = useTranslation();
   const [activeSection, setActiveSection] = useState("home");
-
+  
   useEffect(() => {
     document.dir = i18n.language === 'ar' ? 'rtl' : 'ltr';
     document.documentElement.lang = i18n.language;

@@ -14,9 +14,9 @@
   "about": {
     "title": "About",
     "subtitle": "Me",
-    "lead": "Hello! I'm Yassir, a 4th-year engineering student with a relentless drive for understanding how things work beneath the surface.",
-    "p1": "My journey into software engineering began with a fascination for problem-solving and logic. Fast-forward to today, I've had the privilege of building software for hackathons, contributing to open-source projects, and developing solutions ranging from voice cloning APIs to specialized dashboards.",
-    "p2": "I thrive in environments where I can leverage my academic foundation in engineering to tackle real-world software architecture challenges. Whether it's optimizing a backend service or crafting a pixel-perfect UI, I approach every task with a commitment to excellence.",
+    "lead": "Hello! I'm Yassir, a 4th-year software engineering student at EMSI Tanger.",
+    "p1": "My focus is on engineering resilient backend systems and integrating AI models into practical applications. Recently, I've built solutions ranging from high-performance voice cloning APIs (VoiceLegacy) to predictive healthcare dashboards.",
+    "p2": "Beyond coursework, I serve as President of the InnovXtech Club, where I organize hackathons and lead cybersecurity workshops on reverse engineering and cryptography. I'm actively seeking opportunities to tackle hard architectural challenges in a professional engineering environment.",
     "skills": {
       "frontend": {
         "title": "Frontend Development",
