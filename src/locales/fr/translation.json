@@ -1,38 +1,255 @@
 {
-  "nav": { "home": "Accueil", "primary": "Navigation principale", "work": "Projets", "experience": "Parcours", "evidence": "Expertise", "cv": "CV", "contact": "Contact", "resume": "Télécharger le CV", "backToTop": "Haut de page", "openMenu": "Ouvrir le menu", "closeMenu": "Fermer le menu", "skip": "Aller au contenu" },
-  "languages": { "en": "English", "fr": "Français", "ar": "العربية" },
-  "hero": { "availability": "Disponible pour des opportunités en ingénierie full-stack", "role": "Ingénieur full-stack", "description": "Je crée des produits web centrés sur l’utilisateur, du frontend au backend, au cloud et aux workflows assistés par l’IA.", "workCta": "Voir une sélection de projets", "cvCta": "CV et parcours", "socialLabel": "Liens de contact et profils", "emailLabel": "Envoyer un e-mail à Yassir", "githubLabel": "Voir le GitHub de Yassir", "linkedinLabel": "Voir le LinkedIn de Yassir", "portraitAlt": "Portrait de Yassir Amrani", "portraitCaption": "Ingénierie logicielle · Tanger, Maroc" },
-  "work": { "title": "Projets sélectionnés", "intro": "Trois projets qui démontrent la réflexion produit, l’étendue technique et une reconnaissance au-delà du cadre académique.", "labels": { "contribution": "Contribution", "outcome": "Preuve" }, "repository": "Dépôt", "demo": "Projet en ligne", "techLabel": "Technologies utilisées dans {{project}}", "repositoryFor": "Ouvrir le dépôt {{project}}", "archiveTitle": "Archives des projets", "featured": { "voicelegacy": { "summary": "Une plateforme de préservation vocale propulsée par l’IA, avec interface React et service FastAPI.", "contribution": "Développement du frontend React et du backend FastAPI pour les workflows de synthèse vocale.", "outcome": "Sélectionné parmi les 20 meilleurs projets mondiaux au Merge Hackathon 2026.", "imageAlt": "Interface de l’application VoiceLegacy" }, "petyplant": { "summary": "Un système d’arrosage intelligent reliant des conseils IA pour les plantes à une plateforme web.", "contribution": "Contribution à un concept IoT et IA pour suivre et optimiser les besoins des plantes.", "outcome": "Premier prix au Hackathon Vert, EMSI Tanger et Es.Maroc.Org.", "imageAlt": "Système d’arrosage et plateforme web PetyPlant" }, "wijha": { "summary": "Une plateforme académique full-stack de planification de voyage avec intégrations hôtelières et conditions de visa.", "contribution": "Réalisation de l’application Laravel, Tailwind CSS, MySQL et JavaScript.", "outcome": "Projet réalisé dans le cadre des études d’ingénierie.", "imageAlt": "Application de planification de voyage Wijha" } }, "archive": { "diablife": "Tableau de bord santé", "mhealth": "Backend de métriques santé", "happlant": "Concept de suivi des plantes", "guidini": "Compagnon touristique", "infraGuard": "Prototype d’interface de sécurité", "taskManager": "Application web de gestion des tâches" } },
-  "experience": { "title": "Expérience et reconnaissance", "intro": "Un parcours antéchronologique d’expériences d’ingénierie, de distinctions et de leadership associatif.", "kinds": { "experience": "Expérience", "recognition": "Distinction", "leadership": "Leadership" }, "items": { "president": { "title": "Président / Étudiant ingénieur", "organization": "Club InnovXtech · EMSI Tanger", "description": "Présidence du club en parallèle des études d’ingénierie et de la réalisation de produits académiques." }, "merge": { "title": "Prix de participation d’honneur", "organization": "The Merge Hackathon 2026", "description": "VoiceLegacy a été sélectionné parmi les 20 meilleurs projets mondiaux." }, "yazaki": { "title": "Stagiaire ingénieur logiciel", "organization": "Yazaki Morocco · Hybride", "description": "Stage d’été centré sur l’infrastructure et la conception logicielle à Tanger." }, "guidini": { "title": "Deuxième prix", "organization": "Hackathon IA & Villes Résilientes 2030", "description": "Distinction pour Guidini, compagnon du tourisme local et de l’emploi." }, "petyplant": { "title": "Premier prix", "organization": "Hackathon Vert · EMSI Tanger", "description": "Direction de Team Thinkera avec un système d’arrosage intelligent et une plateforme communautaire IA." }, "lear": { "title": "Stagiaire ingénieur logiciel", "organization": "Lear Corporation · Sur site", "description": "Stage d’été axé sur la maintenance préventive et la réparation des systèmes." }, "happlant": { "title": "Deuxième prix", "organization": "Compétition Innovation EMSI", "description": "Distinction pour un système de surveillance et d’irrigation automatisée avec chatbot IA." }, "cyber": { "title": "Animateur d’ateliers cybersécurité", "organization": "Club InnovXtech", "description": "Organisation et coanimation d’ateliers sur le reverse engineering, le pentesting et la cryptographie." } } },
-  "evidence": { "title": "Preuves d’ingénierie", "intro": "Les domaines de pratique et les certifications choisies qui soutiennent les projets.", "strengthsTitle": "Domaines de pratique", "certificationsTitle": "Certifications sélectionnées", "strengths": { "frontend": { "title": "Systèmes frontend", "description": "React, TypeScript, interfaces responsives et interactions accessibles." }, "backend": { "title": "Services backend", "description": "Python, FastAPI, Node.js, conception d’API et PostgreSQL." }, "cloud": { "title": "Livraison et cloud", "description": "Docker, AWS, Supabase, Vercel et workflows de déploiement." } }, "certifications": { "oracleDb": {"title": "Oracle Database Administration 2019 Certified Professional", "issuer": "Oracle · Décembre 2026"}, "oracleJava": {"title": "Oracle Certified Professional: Java SE 17 Developer", "issuer": "Oracle · Octobre 2026"}, "python": { "title": "Using Python to Access Web Data", "issuer": "University of Michigan · 2025" }, "softwareDesign": { "title": "Software Design and Project Management", "issuer": "Hong Kong University of Science and Technology · 2025" }, "cpp": { "title": "Programmation orientée objet en C++", "issuer": "École Polytechnique Fédérale de Lausanne · 2025" }, "english": { "title": "EF SET English Certificate — C2 Proficient", "issuer": "EF SET · 2022" } } },
+  "nav": {
+    "home": "Accueil",
+    "primary": "Navigation principale",
+    "work": "Projets",
+    "experience": "Parcours",
+    "evidence": "Compétences",
+    "cv": "CV",
+    "contact": "Contact",
+    "resume": "Télécharger le CV",
+    "backToTop": "Haut de page",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "skip": "Aller au contenu"
+  },
+  "languages": {
+    "en": "English",
+    "fr": "Français",
+    "ar": "العربية"
+  },
+  "hero": {
+    "availability": "En recherche de stage PFE pour 2027",
+    "role": "Développeur full-stack",
+    "description": "Je développe des API Java et des interfaces Angular. Chez Mubea et Yazaki, j’ai conçu des outils de gestion des congés et de suivi de production.",
+    "workCta": "Voir les projets",
+    "cvCta": "Voir le CV",
+    "socialLabel": "Liens de contact et profils",
+    "emailLabel": "Envoyer un e-mail à Yassir",
+    "githubLabel": "Voir le GitHub de Yassir",
+    "linkedinLabel": "Voir le LinkedIn de Yassir",
+    "portraitAlt": "Portrait de Yassir Amrani",
+    "portraitCaption": "EMSI Tanger · Maroc"
+  },
+  "work": {
+    "title": "Projets sélectionnés",
+    "intro": "Mes applications aident les équipes à analyser des incidents, à étudier des candidatures et à interpréter des données de capteurs.",
+    "labels": {
+      "contribution": "Ma contribution",
+      "outcome": "Résultat"
+    },
+    "repository": "Voir le code sur GitHub",
+    "techLabel": "Technologies utilisées dans {{project}}",
+    "repositoryFor": "Ouvrir le dépôt {{project}}",
+    "archiveTitle": "Autres projets",
+    "featured": {
+      "pulseops": {
+        "summary": "Un tableau de bord qui relie chaque incident aux journaux des applications concernées.",
+        "contribution": "J’ai mis en place la reprise de session Angular via Spring Boot, testé la déconnexion et entraîné un modèle de classification des logs.",
+        "outcome": "Le modèle atteint un score F1 macro moyen de 90,46 % en validation croisée à cinq plis sur 520 messages synthétiques."
+      },
+      "recruitai": {
+        "summary": "Une plateforme qui compare les compétences des CV PDF aux exigences des offres.",
+        "contribution": "J’ai créé une route REST en Jakarta EE et relié le tableau de bord Angular au service d’analyse Python.",
+        "outcome": "Le recruteur peut relancer l’analyse sans redéposer le CV. Un calcul local prend le relais si Gemini est indisponible."
+      },
+      "tangerscope": {
+        "summary": "Un outil pour comparer le trafic, le bruit et la qualité de l’air simulés dans quatre quartiers de Tanger.",
+        "contribution": "J’ai traité les flux de capteurs avec Kafka et Spark, puis analysé une année de relevés avec Spark SQL.",
+        "outcome": "Sur 140 160 relevés simulés, les 48 bilans mensuels et les 16 bilans saisonniers concordent avec un calcul indépendant sous SQLite."
+      }
+    },
+    "archive": {
+      "trauck": "Gestion de flotte, plans de chargement et signalement des incidents.",
+      "voicelegacy": "Synthèse vocale multilingue à partir d’un court extrait audio.",
+      "infraGuard": "Détection d’anomalies routières et estimation des réparations sur un trajet GPS simulé.",
+      "halfstep": "Exercices interactifs pour repérer les erreurs de raisonnement sur les fractions.",
+      "gapweek": "Calendrier de paiements pour comparer les échéances et anticiper les découverts.",
+      "petyplant": "Arrosage intelligent et plateforme communautaire pour l’entretien des plantes.",
+      "wijha": "Planification de voyages, recherche d’hôtels et conditions de visa.",
+      "diablife": "Tableau de bord de suivi de la glycémie et des repas.",
+      "mhealth": "Service Java pour le suivi des indicateurs de santé.",
+      "happlant": "Suivi des plantes et arrosage automatisé avec assistant conversationnel.",
+      "guidini": "Guide touristique pour découvrir des activités locales.",
+      "taskManager": "Application web de gestion des tâches."
+    },
+    "filterLabel": "Filtrer les projets par domaine",
+    "filters": {
+      "all": "Tous",
+      "web": "Web",
+      "ai": "IA",
+      "iot": "IoT"
+    },
+    "chart": {
+      "title": "Moyenne mensuelle simulée",
+      "month": "Mois de simulation"
+    }
+  },
+  "experience": {
+    "title": "Parcours",
+    "intro": "Trois stages dans l’industrie automobile, de la maintenance des équipements au développement d’outils pour la production et les ressources humaines.",
+    "awards": "Distinctions",
+    "leadership": "Engagement associatif",
+    "items": {
+      "mubea": {
+        "organization": "Mubea",
+        "title": "Stagiaire en développement logiciel",
+        "period": "Sept. – déc. 2026",
+        "description": "J’ai développé MubeAbsent en ASP.NET Core et SQLite. L’application gère les validations et les soldes à la demi-journée. Le calendrier partagé préserve la confidentialité des motifs."
+      },
+      "yazaki": {
+        "organization": "Yazaki",
+        "title": "Stagiaire ingénieur logiciel",
+        "period": "Juil. – août 2025",
+        "description": "J’ai conçu une application web et des tableaux de bord interactifs pour suivre la production en temps réel."
+      },
+      "lear": {
+        "organization": "Lear Corporation",
+        "title": "Stagiaire en maintenance",
+        "period": "2024",
+        "description": "J’ai participé à la maintenance préventive et corrective d’équipements industriels connectés."
+      },
+      "merge": {
+        "organization": "The Merge Hackathon 2026",
+        "title": "VoiceLegacy · Top 20 mondial"
+      },
+      "agorai": {
+        "organization": "Hackathon AgorAI",
+        "title": "VoiceLegacy · 1er prix"
+      },
+      "petyplant": {
+        "organization": "Hackathon Vert",
+        "title": "PetyPlant · 1er prix"
+      },
+      "happlant": {
+        "organization": "Concours d’innovation EMSI",
+        "title": "HapPlant · 2e prix"
+      },
+      "president": {
+        "organization": "InnovXTech · EMSI Tanger",
+        "title": "Président du Laboratoire de recherche et d’innovation"
+      },
+      "loop": {
+        "organization": "LOOP",
+        "title": "Ancien coach de projets en intelligence artificielle"
+      },
+      "cyber": {
+        "organization": "InnovXTech · 2024",
+        "title": "Coanimation d’ateliers de cybersécurité"
+      }
+    }
+  },
+  "evidence": {
+    "title": "Compétences",
+    "intro": "Je travaille surtout avec Java, Spring Boot et Angular. J’utilise aussi Python et Spark pour la classification de textes et l’analyse de données.",
+    "strengthsTitle": "Domaines techniques",
+    "certificationsTitle": "Certifications et formations",
+    "strengths": {
+      "backend": {
+        "title": "Développement back-end",
+        "description": "Java, Spring Boot, Jakarta EE, C#, ASP.NET Core, PostgreSQL, Oracle Database"
+      },
+      "frontend": {
+        "title": "Interfaces web",
+        "description": "Angular, TypeScript, React, JavaScript"
+      },
+      "data": {
+        "title": "Données et IA",
+        "description": "Python, FastAPI, scikit-learn, OpenCV, Kafka, Spark SQL"
+      },
+      "delivery": {
+        "title": "Tests et intégration",
+        "description": "JUnit, Maven, Jenkins, Docker, Git"
+      }
+    },
+    "certifications": {
+      "oracleDb": {
+        "title": "Oracle Database Administration 2019 Certified Professional",
+        "issuer": "Oracle · Décembre 2026"
+      },
+      "oracleJava": {
+        "title": "Oracle Certified Professional: Java SE 17 Developer",
+        "issuer": "Oracle · Octobre 2026"
+      },
+      "python": {
+        "title": "Using Python to Access Web Data",
+        "issuer": "University of Michigan · 2025"
+      },
+      "softwareDesign": {
+        "title": "Software Design and Project Management",
+        "issuer": "Hong Kong University of Science and Technology · 2025"
+      },
+      "cpp": {
+        "title": "Programmation orientée objet en C++",
+        "issuer": "École Polytechnique Fédérale de Lausanne · 2025"
+      },
+      "english": {
+        "title": "EF SET English Certificate",
+        "issuer": "EF SET · 2022"
+      }
+    }
+  },
   "cv": {
-    "title": "CV",
-    "intro": "Le document formel, repris du CV téléchargeable : profil, compétences clés, expérience, formation, certifications et langues.",
+    "title": "Curriculum vitae",
+    "intro": "Téléchargez mon CV d’une page en français ou en anglais, ou imprimez la version ci-dessous.",
     "documentLabel": "Curriculum vitae de Yassir Amrani",
-    "download": "Télécharger le PDF",
-    "downloadPending": "PDF non publié — utilisez Imprimer / Enregistrer en PDF",
-    "print": "Imprimer / Enregistrer en PDF",
+    "download": {
+      "fr": "CV français (PDF)",
+      "en": "CV anglais (PDF)"
+    },
+    "print": "Imprimer le CV",
     "location": "Tanger, Maroc",
-    "role": "Élève ingénieur informatique et réseaux",
-    "profileTitle": "Profil",
-    "summary": "Étudiant en dernière année d’ingénierie informatique et réseaux à l’EMSI Tanger, certifié par Oracle en développement Java SE 17 et en administration de bases de données. Je recherche un stage de fin d’études en développement logiciel au Maroc.",
+    "role": "Développeur full-stack · Java et Angular",
+    "summary": "Élève ingénieur en dernière année à l’EMSI Tanger, je recherche un stage de fin d’études pour 2027. J’ai effectué trois stages dans l’industrie automobile et obtenu deux certifications Oracle.",
     "skillsTitle": "Compétences clés",
-    "experienceTitle": "Expérience et engagement associatif",
+    "experienceTitle": "Stages",
     "educationTitle": "Formation",
-    "awardsTitle": "Distinctions",
     "certificationsTitle": "Certificats",
     "languagesTitle": "Langues",
-    "softSkillsTitle": "Soft skills",
-    "footnote": "Le CV complet et à jour est téléchargeable en PDF en haut de cette section.",
-    "toolbox": { "backend": "Développement back-end", "frontend": "Développement front-end", "data": "Data & IA", "tools": "Bases de données & outils" },
-    "education": { "items": {
-      "engineering": { "title": "Ingénierie informatique & réseaux", "organization": "EMSI — Tanger", "period": "01/2024 — En cours" },
-      "prepa": { "title": "Classes préparatoires intégrées", "organization": "EMSI — Tanger", "period": "01/2022 — 01/2024" },
-      "bac": { "title": "Baccalauréat sciences physiques", "organization": "Lycée Abdlkhalek Torres", "period": "01/2021 — 01/2022" }
-    } },
-    "languages": { "arabic": "Arabe", "french": "Français", "english": "Anglais" },
-    "languageLevels": { "native": "Langue maternelle", "b2": "Intermédiaire supérieur (B2)", "c1": "Avancé (C1)" },
-    "softSkills": { "problemSolving": "Résolution de problèmes", "teamwork": "Travail en équipe", "adaptability": "Adaptabilité & apprentissage" }
+    "toolbox": {
+      "backend": "Développement back-end",
+      "frontend": "Développement front-end",
+      "data": "Data & IA",
+      "tools": "Bases de données & outils"
+    },
+    "education": {
+      "items": {
+        "engineering": {
+          "title": "Ingénierie informatique & réseaux",
+          "organization": "EMSI — Tanger",
+          "period": "2024 – 2027 (prévu)"
+        },
+        "prepa": {
+          "title": "Classes préparatoires intégrées",
+          "organization": "EMSI — Tanger",
+          "period": "2022 – 2024"
+        }
+      }
+    },
+    "languages": {
+      "arabic": "Arabe",
+      "french": "Français",
+      "english": "Anglais"
+    },
+    "languageLevels": {
+      "native": "Langue maternelle",
+      "b2": "Intermédiaire supérieur (B2)",
+      "c1": "C1 · EF SET"
+    },
+    "projects": {
+      "pulseops": "Supervision et classification des logs. F1 macro moyen de 90,46 % sur 520 messages synthétiques.",
+      "recruitai": "Suivi des candidatures et analyse de CV avec Gemini et calcul local de secours.",
+      "trauck": "Gestion de flotte, plans de chargement et suivi des incidents.",
+      "tangerscope": "Analyse de 140 160 relevés simulés avec Spark SQL.",
+      "voicelegacy": "Synthèse vocale multilingue. 1er prix à AgorAI et top 20 du Merge Hackathon 2026.",
+      "infraGuard": "Détection d’anomalies urbaines et estimation des réparations."
+    }
   },
-  "contact": { "title": "Construisons quelque chose d’utile.", "description": "Ouvert aux opportunités full-stack, aux échanges techniques et au travail produit collaboratif.", "email": "E-mail", "cv": "CV" }, "footer": "© {{year}} Yassir Amrani"
+  "contact": {
+    "title": "Contact",
+    "description": "Je recherche un stage de fin d’études en développement logiciel pour 2027. Contactez-moi par e-mail ou sur LinkedIn.",
+    "email": "E-mail",
+    "cv": "CV"
+  },
+  "footer": "© {{year}} Yassir Amrani"
 }

@@ -1,16 +1,15 @@
 import { useEffect, useRef, useState } from 'react';
-import { FiFileText, FiGlobe, FiMenu, FiX } from 'react-icons/fi';
+import { FiGlobe, FiMenu, FiX } from 'react-icons/fi';
 import { useTranslation } from 'react-i18next';
-import { profile } from '../data/portfolio';
-import useResumeAvailability from '../hooks/useResumeAvailability';
+import { profile, type Resume } from '../data/portfolio';
+import CvDownloads from './CvDownloads';
 
-const Navbar = ({ activeSection }: { activeSection: string }) => {
+const Navbar = ({ activeSection, files }: { activeSection: string; files: Resume[] }) => {
   const { t, i18n } = useTranslation();
   const [menuOpen, setMenuOpen] = useState(false);
   const [languagesOpen, setLanguagesOpen] = useState(false);
   const [progress, setProgress] = useState(0);
   const languageRef = useRef<HTMLDivElement>(null);
-  const hasResume = useResumeAvailability();
   const links = ['work', 'experience', 'evidence', 'cv', 'contact'] as const;
   const language = i18n.resolvedLanguage ?? i18n.language;
 
@@ -50,8 +49,8 @@ const Navbar = ({ activeSection }: { activeSection: string }) => {
       <div className="site-nav">
         <a className="wordmark" href="#home" aria-label={t('nav.home')}><span>{profile.firstName}</span><b>{profile.surname}</b></a>
         <nav id="site-menu" className={menuOpen ? 'nav-links open' : 'nav-links'} aria-label={t('nav.primary')}>
-          {links.map((link) => <a key={link} className={activeSection === link ? 'active' : ''} href={`#${link}`} onClick={() => setMenuOpen(false)}>{t(`nav.${link}`)}</a>)}
-          {hasResume && <a className="nav-resume" href={profile.resumeUrl} download={profile.resumeFileName} onClick={() => setMenuOpen(false)}><FiFileText aria-hidden="true" /> {t('nav.resume')}</a>}
+          {links.map((link) => <a key={link} aria-current={activeSection === link ? 'location' : undefined} className={activeSection === link ? 'active' : ''} href={`#${link}`} onClick={() => setMenuOpen(false)}>{t(`nav.${link}`)}</a>)}
+          <CvDownloads files={files} compact onSelect={() => setMenuOpen(false)} />
         </nav>
         <div className="nav-actions">
           <div className="language-picker" ref={languageRef}>

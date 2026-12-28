@@ -1,63 +1,255 @@
 {
-  "nav": { "home": "Home", "primary": "Primary navigation", "work": "Work", "experience": "Experience", "evidence": "Evidence", "cv": "CV", "contact": "Contact", "resume": "Download CV", "backToTop": "Back to top", "openMenu": "Open menu", "closeMenu": "Close menu", "skip": "Skip to content" },
-  "languages": { "en": "English", "fr": "Français", "ar": "العربية" },
-  "hero": { "availability": "Available for full-stack engineering opportunities", "role": "Full-stack Engineer", "description": "I build user-centred web products across the frontend, backend, cloud, and AI-enabled workflows.", "workCta": "View selected work", "cvCta": "Résumé & CV", "socialLabel": "Contact and profile links", "emailLabel": "Email Yassir", "githubLabel": "Visit Yassir's GitHub", "linkedinLabel": "Visit Yassir's LinkedIn", "portraitAlt": "Portrait of Yassir Amrani", "portraitCaption": "Software engineering · Tangier, Morocco" },
+  "nav": {
+    "home": "Home",
+    "primary": "Primary navigation",
+    "work": "Projects",
+    "experience": "Experience",
+    "evidence": "Skills",
+    "cv": "CV",
+    "contact": "Contact",
+    "resume": "Download CV",
+    "backToTop": "Back to top",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "skip": "Skip to content"
+  },
+  "languages": {
+    "en": "English",
+    "fr": "Français",
+    "ar": "العربية"
+  },
+  "hero": {
+    "availability": "Seeking a final-year internship in 2027",
+    "role": "Full-stack developer",
+    "description": "I build Java APIs and Angular interfaces. At Mubea and Yazaki, I worked on tools for leave approvals and production monitoring.",
+    "workCta": "Explore projects",
+    "cvCta": "View CV",
+    "socialLabel": "Contact and profile links",
+    "emailLabel": "Email Yassir",
+    "githubLabel": "Visit Yassir's GitHub",
+    "linkedinLabel": "Visit Yassir's LinkedIn",
+    "portraitAlt": "Portrait of Yassir Amrani",
+    "portraitCaption": "EMSI Tangier · Morocco"
+  },
   "work": {
-    "title": "Selected work", "intro": "Three projects that show product thinking, implementation range, and work recognised beyond the classroom.", "labels": { "contribution": "Contribution", "outcome": "Evidence" }, "repository": "Repository", "demo": "Live project", "techLabel": "Technology used in {{project}}", "repositoryFor": "Open the {{project}} repository", "archiveTitle": "Project archive",
-    "featured": {
-      "voicelegacy": { "summary": "An AI-powered voice preservation platform with a React interface and FastAPI service.", "contribution": "Built the React frontend and FastAPI backend for speech synthesis workflows.", "outcome": "Selected among the top 20 projects globally at The Merge Hackathon 2026.", "imageAlt": "VoiceLegacy application interface" },
-      "petyplant": { "summary": "An intelligent watering system that connects AI-informed plant care with a web platform.", "contribution": "Contributed to an IoT and AI concept for monitoring and optimising plant needs.", "outcome": "First-place project at Hackathon Vert, EMSI Tanger and Es.Maroc.Org.", "imageAlt": "PetyPlant watering system and web platform" },
-      "wijha": { "summary": "A full-stack academic travel-planning platform with hotel and visa-condition integrations.", "contribution": "Delivered the Laravel, Tailwind CSS, MySQL, and JavaScript application.", "outcome": "Completed as an academic engineering project.", "imageAlt": "Wijha travel planning application" }
+    "title": "Selected projects",
+    "intro": "I work on software that helps teams investigate incidents, review applications and understand sensor data.",
+    "labels": {
+      "contribution": "My contribution",
+      "outcome": "Result"
     },
-    "archive": { "diablife": "Healthcare dashboard", "mhealth": "Health metrics backend", "happlant": "Plant monitoring concept", "guidini": "Tourism companion", "infraGuard": "Security interface prototype", "taskManager": "Task management web app" }
+    "repository": "View code on GitHub",
+    "techLabel": "Technology used in {{project}}",
+    "repositoryFor": "Open the {{project}} repository",
+    "archiveTitle": "More projects",
+    "featured": {
+      "pulseops": {
+        "summary": "A monitoring dashboard that connects incidents to the application logs behind them.",
+        "contribution": "I restored Angular sessions through Spring Boot, tested logout and trained a model to classify four types of log messages.",
+        "outcome": "The model averaged 90.46% macro-F1 across five validation folds, grouping 520 synthetic messages by template."
+      },
+      "recruitai": {
+        "summary": "A recruiting platform that matches skills in PDF résumés to job requirements.",
+        "contribution": "I added a Jakarta EE endpoint for repeat reviews and connected the Angular dashboard to a Python analysis service.",
+        "outcome": "Recruiters can rerun a review without a new upload. Local scoring keeps the comparison available if Gemini goes offline."
+      },
+      "tangerscope": {
+        "summary": "An environmental data pipeline that compares simulated traffic, noise and air quality across four Tangier neighborhoods.",
+        "contribution": "I processed sensor streams with Kafka and Spark and analyzed a year of simulated readings with Spark SQL.",
+        "outcome": "All 48 monthly and 16 seasonal reports matched an independent SQLite calculation on 140,160 simulated readings."
+      }
+    },
+    "archive": {
+      "trauck": "Fleet management, trip planning and incident reports.",
+      "voicelegacy": "Multilingual speech synthesis from a short voice sample.",
+      "infraGuard": "Street defect detection and repair estimates along a simulated GPS route.",
+      "halfstep": "Live classroom exercises that identify misconceptions about fractions.",
+      "gapweek": "A payment calendar for comparing bills and spotting potential overdrafts.",
+      "petyplant": "Smart irrigation and a community platform for plant care.",
+      "wijha": "Travel planning with hotel listings and visa requirements.",
+      "diablife": "A dashboard for tracking blood glucose and meal history.",
+      "mhealth": "A Java backend for health metrics.",
+      "happlant": "Plant monitoring and automated watering with a chatbot.",
+      "guidini": "A travel companion for discovering local experiences.",
+      "taskManager": "A web app for organizing tasks."
+    },
+    "filterLabel": "Filter projects by field",
+    "filters": {
+      "all": "All",
+      "web": "Web",
+      "ai": "AI",
+      "iot": "IoT"
+    },
+    "chart": {
+      "title": "Simulated monthly mean",
+      "month": "Simulation month"
+    }
   },
   "experience": {
-    "title": "Experience & recognition", "intro": "A reverse-chronological record of engineering experience, project recognition, and community leadership.", "kinds": { "experience": "Experience", "recognition": "Recognition", "leadership": "Leadership" },
+    "title": "Experience",
+    "intro": "Three internships in the automotive industry, from equipment maintenance to building software for production and HR teams.",
+    "awards": "Awards",
+    "leadership": "Community & leadership",
     "items": {
-      "president": { "title": "President / Engineering Student", "organization": "InnovXtech Club · EMSI Tanger", "description": "Serving as president while pursuing software engineering studies and delivering academic product work." },
-      "merge": { "title": "Honorary Participation Award", "organization": "The Merge Hackathon 2026", "description": "VoiceLegacy was selected among the top 20 projects globally." },
-      "yazaki": { "title": "Software Engineer Intern", "organization": "Yazaki Morocco · Hybrid", "description": "Summer internship focused on software infrastructure and software design in Tangier." },
-      "guidini": { "title": "Second Prize Winner", "organization": "Hackathon IA & Villes Résilientes 2030", "description": "Recognised for Guidini, a local tourism companion supporting authentic experiences and employment opportunities." },
-      "petyplant": { "title": "First Place Winner", "organization": "Hackathon Vert · EMSI Tanger", "description": "Led Team Thinkera with an intelligent watering system and AI-driven plant community platform." },
-      "lear": { "title": "Software Engineer Intern", "organization": "Lear Corporation · On-site", "description": "Summer internship focused on preventive maintenance and system repair." },
-      "happlant": { "title": "Second Prize Winner", "organization": "EMSI Innovation Competition", "description": "Recognised for a plant surveillance and automated irrigation system with an AI chatbot." },
-      "cyber": { "title": "Cybersecurity Workshop Animator", "organization": "InnovXtech Club", "description": "Organised and co-animated reverse engineering, pentesting, and cryptography workshops." }
+      "mubea": {
+        "organization": "Mubea",
+        "title": "Software development intern",
+        "period": "Sep – Dec 2026",
+        "description": "I built MubeAbsent with ASP.NET Core and SQLite. It handles approvals, half-day leave balances and a shared calendar that keeps absence reasons private."
+      },
+      "yazaki": {
+        "organization": "Yazaki",
+        "title": "Software engineering intern",
+        "period": "Jul – Aug 2025",
+        "description": "I developed a web application with interactive dashboards so teams could monitor production data in real time."
+      },
+      "lear": {
+        "organization": "Lear Corporation",
+        "title": "Maintenance intern",
+        "period": "2024",
+        "description": "I assisted with preventive maintenance and repairs on connected industrial equipment."
+      },
+      "merge": {
+        "organization": "The Merge Hackathon 2026",
+        "title": "VoiceLegacy · Top 20 worldwide"
+      },
+      "agorai": {
+        "organization": "AgorAI Hackathon",
+        "title": "VoiceLegacy · First place"
+      },
+      "petyplant": {
+        "organization": "Hackathon Vert",
+        "title": "PetyPlant · First place"
+      },
+      "happlant": {
+        "organization": "EMSI Innovation Competition",
+        "title": "HapPlant · Second place"
+      },
+      "president": {
+        "organization": "InnovXTech · EMSI Tangier",
+        "title": "President, Research and Innovation Lab"
+      },
+      "loop": {
+        "organization": "LOOP",
+        "title": "Former AI project coach"
+      },
+      "cyber": {
+        "organization": "InnovXTech · 2024",
+        "title": "Cybersecurity workshop co-organizer"
+      }
     }
   },
   "evidence": {
-    "title": "Engineering evidence", "intro": "The working areas and selected credentials that support the project record.", "strengthsTitle": "Working areas", "certificationsTitle": "Selected credentials",
-    "strengths": { "frontend": { "title": "Frontend systems", "description": "React, TypeScript, responsive interfaces, and accessible interaction." }, "backend": { "title": "Backend services", "description": "Python, FastAPI, Node.js, API design, and PostgreSQL." }, "cloud": { "title": "Delivery & cloud", "description": "Docker, AWS, Supabase, Vercel, and deployment workflows." } },
-    "certifications": { "oracleDb": {"title": "Oracle Database Administration 2019 Certified Professional", "issuer": "Oracle · December 2026"}, "oracleJava": {"title": "Oracle Certified Professional: Java SE 17 Developer", "issuer": "Oracle · October 2026"}, "python": { "title": "Using Python to Access Web Data", "issuer": "University of Michigan · 2025" }, "softwareDesign": { "title": "Software Design and Project Management", "issuer": "Hong Kong University of Science and Technology · 2025" }, "cpp": { "title": "Object-Oriented Programming in C++", "issuer": "École Polytechnique Fédérale de Lausanne · 2025" }, "english": { "title": "EF SET English Certificate — C2 Proficient", "issuer": "EF SET · 2022" } }
+    "title": "Skills & credentials",
+    "intro": "My main stack is Java, Spring Boot and Angular. I also use Python and Spark for text classification and data analysis.",
+    "strengthsTitle": "Technical skills",
+    "certificationsTitle": "Certifications & courses",
+    "strengths": {
+      "backend": {
+        "title": "Back end",
+        "description": "Java, Spring Boot, Jakarta EE, C#, ASP.NET Core, PostgreSQL, Oracle Database"
+      },
+      "frontend": {
+        "title": "Front end",
+        "description": "Angular, TypeScript, React, JavaScript"
+      },
+      "data": {
+        "title": "Data and AI",
+        "description": "Python, FastAPI, scikit-learn, OpenCV, Kafka, Spark SQL"
+      },
+      "delivery": {
+        "title": "Testing and delivery",
+        "description": "JUnit, Maven, Jenkins, Docker, Git"
+      }
+    },
+    "certifications": {
+      "oracleDb": {
+        "title": "Oracle Database Administration 2019 Certified Professional",
+        "issuer": "Oracle · December 2026"
+      },
+      "oracleJava": {
+        "title": "Oracle Certified Professional: Java SE 17 Developer",
+        "issuer": "Oracle · October 2026"
+      },
+      "python": {
+        "title": "Using Python to Access Web Data",
+        "issuer": "University of Michigan · 2025"
+      },
+      "softwareDesign": {
+        "title": "Software Design and Project Management",
+        "issuer": "Hong Kong University of Science and Technology · 2025"
+      },
+      "cpp": {
+        "title": "Object-Oriented Programming in C++",
+        "issuer": "École Polytechnique Fédérale de Lausanne · 2025"
+      },
+      "english": {
+        "title": "EF SET English Certificate",
+        "issuer": "EF SET · 2022"
+      }
+    }
   },
   "cv": {
-    "title": "Résumé",
-    "intro": "The formal record, restated from the downloadable CV: profile, core skills, experience, education, credentials, and languages.",
+    "title": "Curriculum vitae",
+    "intro": "Download my one-page CV in English or French, or print the version below.",
     "documentLabel": "Curriculum vitae for Yassir Amrani",
-    "download": "Download PDF",
-    "downloadPending": "PDF not published yet — use Print / Save as PDF",
-    "print": "Print / Save as PDF",
+    "download": {
+      "fr": "French CV (PDF)",
+      "en": "English CV (PDF)"
+    },
+    "print": "Print CV",
     "location": "Tangier, Morocco",
-    "role": "Computer Science & Networks Engineering Student",
-    "profileTitle": "Profile",
-    "summary": "Final-year computer science and networks engineering student at EMSI Tangier, certified by Oracle in Java SE 17 development and database administration. I’m looking for a final-year software engineering internship in Morocco.",
+    "role": "Full-stack developer · Java & Angular",
+    "summary": "Final-year engineering student at EMSI Tangier seeking a 2027 internship. I have completed three internships in the automotive industry and hold two Oracle professional certifications.",
     "skillsTitle": "Core skills",
-    "experienceTitle": "Experience & leadership",
+    "experienceTitle": "Internships",
     "educationTitle": "Education",
-    "awardsTitle": "Awards",
     "certificationsTitle": "Certifications",
     "languagesTitle": "Languages",
-    "softSkillsTitle": "Soft skills",
-    "footnote": "The complete, current CV is available as a PDF download at the top of this section.",
-    "toolbox": { "backend": "Back-end development", "frontend": "Front-end development", "data": "Data & AI", "tools": "Databases & tools" },
-    "education": { "items": {
-      "engineering": { "title": "Computer Science & Networks Engineering", "organization": "EMSI — Tangier", "period": "01/2024 — Present" },
-      "prepa": { "title": "Integrated Preparatory Classes", "organization": "EMSI — Tangier", "period": "01/2022 — 01/2024" },
-      "bac": { "title": "Baccalauréat, Physical Sciences", "organization": "Lycée Abdlkhalek Torres", "period": "01/2021 — 01/2022" }
-    } },
-    "languages": { "arabic": "Arabic", "french": "French", "english": "English" },
-    "languageLevels": { "native": "Native", "b2": "Upper intermediate (B2)", "c1": "Advanced (C1)" },
-    "softSkills": { "problemSolving": "Problem solving", "teamwork": "Teamwork", "adaptability": "Adaptability & learning" }
+    "toolbox": {
+      "backend": "Back-end development",
+      "frontend": "Front-end development",
+      "data": "Data & AI",
+      "tools": "Databases & tools"
+    },
+    "education": {
+      "items": {
+        "engineering": {
+          "title": "Computer Science & Networks Engineering",
+          "organization": "EMSI — Tangier",
+          "period": "2024 – 2027 (expected)"
+        },
+        "prepa": {
+          "title": "Integrated Preparatory Classes",
+          "organization": "EMSI — Tangier",
+          "period": "2022 – 2024"
+        }
+      }
+    },
+    "languages": {
+      "arabic": "Arabic",
+      "french": "French",
+      "english": "English"
+    },
+    "languageLevels": {
+      "native": "Native",
+      "b2": "Upper intermediate (B2)",
+      "c1": "C1 · EF SET"
+    },
+    "projects": {
+      "pulseops": "Incident monitoring and four-class log classification. Mean macro-F1 of 90.46% on 520 synthetic messages.",
+      "recruitai": "Applicant tracking and résumé analysis with Gemini and fallback scoring.",
+      "trauck": "Fleet management, loading plans and incident reporting.",
+      "tangerscope": "Spark SQL analysis of 140,160 simulated measurements.",
+      "voicelegacy": "Multilingual speech synthesis. First place at AgorAI and top 20 at The Merge Hackathon 2026.",
+      "infraGuard": "Video detection of street defects and repair estimates."
+    }
   },
-  "contact": { "title": "Let’s build something useful.", "description": "Open to full-stack engineering opportunities, technical conversations, and collaborative product work.", "email": "Email", "cv": "CV" },
+  "contact": {
+    "title": "Get in touch",
+    "description": "I’m looking for a final-year internship in software development for 2027. You can reach me by email or on LinkedIn.",
+    "email": "Email",
+    "cv": "CV"
+  },
   "footer": "© {{year}} Yassir Amrani"
 }

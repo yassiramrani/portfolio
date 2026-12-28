@@ -1,34 +1,25 @@
 import { useEffect, useState } from 'react';
-import { profile } from '../data/portfolio';
+import { resumes, type Resume } from '../data/portfolio';
 
-/**
- * Detects whether a real CV PDF has been published to `public/` without hard-coding a flag.
- * The download action stays hidden while the file is missing or empty, so the page never
- * offers a broken link.
- */
 const useResumeAvailability = () => {
-  const [available, setAvailable] = useState(false);
+  const [available, setAvailable] = useState<Resume[]>([]);
 
   useEffect(() => {
     const controller = new AbortController();
-    let cancelled = false;
-
-    fetch(profile.resumeUrl, { method: 'HEAD', signal: controller.signal })
-      .then((response) => {
-        if (cancelled) return;
-        const contentType = response.headers.get('content-type') ?? '';
-        const lengthHeader = response.headers.get('content-length');
-        const hasBody = lengthHeader === null || Number(lengthHeader) > 0;
-        setAvailable(response.ok && contentType.includes('pdf') && hasBody);
-      })
-      .catch(() => {
-        if (!cancelled) setAvailable(false);
-      });
-
-    return () => {
-      cancelled = true;
-      controller.abort();
-    };
+    // One missing translation should never block the other download.
+    for (const file of resumes) {
+      fetch(file.url, { method: 'HEAD', signal: controller.signal })
+        .then((response) => {
+          const size = response.headers.get('content-length');
+          const type = response.headers.get('content-type') ?? '';
+          if (!controller.signal.aborted && response.ok && type.includes('application/pdf')
+            && (size === null || Number(size) > 0)) {
+            setAvailable((current) => resumes.filter((item) => item === file || current.includes(item)));
+          }
+        })
+        .catch(() => { /* The printable CV stays available offline. */ });
+    }
+    return () => controller.abort();
   }, []);
 
   return available;

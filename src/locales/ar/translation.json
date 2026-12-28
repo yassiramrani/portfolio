@@ -1,38 +1,255 @@
 {
-  "nav": { "home": "الرئيسية", "primary": "التنقل الرئيسي", "work": "المشاريع", "experience": "المسار", "evidence": "الخبرات", "cv": "السيرة الذاتية", "contact": "تواصل", "resume": "تحميل السيرة الذاتية", "backToTop": "العودة إلى الأعلى", "openMenu": "فتح القائمة", "closeMenu": "إغلاق القائمة", "skip": "الانتقال إلى المحتوى" },
-  "languages": { "en": "English", "fr": "Français", "ar": "العربية" },
-  "hero": { "availability": "متاح لفرص هندسة البرمجيات المتكاملة", "role": "مهندس برمجيات Full-stack", "description": "أبني منتجات ويب تركز على المستخدم، من الواجهة الأمامية والخلفية إلى السحابة وسير العمل المدعوم بالذكاء الاصطناعي.", "workCta": "استعراض الأعمال المختارة", "cvCta": "السيرة الذاتية", "socialLabel": "روابط التواصل والملفات المهنية", "emailLabel": "راسل ياسر عبر البريد", "githubLabel": "زيارة GitHub الخاص بياسر", "linkedinLabel": "زيارة LinkedIn الخاص بياسر", "portraitAlt": "صورة ياسر العمراني", "portraitCaption": "هندسة البرمجيات · طنجة، المغرب" },
-  "work": { "title": "أعمال مختارة", "intro": "ثلاثة مشاريع توضح التفكير المنتج، والاتساع التقني، والاعتراف بالعمل خارج الإطار الأكاديمي.", "labels": { "contribution": "المساهمة", "outcome": "دليل" }, "repository": "المستودع", "demo": "المشروع المباشر", "techLabel": "التقنيات المستخدمة في {{project}}", "repositoryFor": "فتح مستودع {{project}}", "archiveTitle": "أرشيف المشاريع", "featured": { "voicelegacy": { "summary": "منصة لحفظ الصوت مدعومة بالذكاء الاصطناعي بواجهة React وخدمة FastAPI.", "contribution": "بناء الواجهة الأمامية بـ React والخلفية بـ FastAPI لمسارات تركيب الكلام.", "outcome": "اختير ضمن أفضل 20 مشروعاً عالمياً في Merge Hackathon 2026.", "imageAlt": "واجهة تطبيق VoiceLegacy" }, "petyplant": { "summary": "نظام ري ذكي يربط رعاية النباتات المدعومة بالذكاء الاصطناعي بمنصة ويب.", "contribution": "المساهمة في تصور يجمع إنترنت الأشياء والذكاء الاصطناعي لمراقبة احتياجات النباتات وتحسينها.", "outcome": "المركز الأول في Hackathon Vert بمدرسة EMSI طنجة وEs.Maroc.Org.", "imageAlt": "نظام ري ومنصة ويب PetyPlant" }, "wijha": { "summary": "منصة أكاديمية متكاملة لتخطيط السفر مع تكاملات الفنادق وشروط التأشيرة.", "contribution": "إنجاز تطبيق Laravel وTailwind CSS وMySQL وJavaScript.", "outcome": "تم إنجازه كمشروع أكاديمي في الهندسة.", "imageAlt": "تطبيق Wijha لتخطيط السفر" } }, "archive": { "diablife": "لوحة تحكم صحية", "mhealth": "خلفية لمقاييس الصحة", "happlant": "فكرة لمراقبة النباتات", "guidini": "مرافق سياحي", "infraGuard": "نموذج واجهة أمنية", "taskManager": "تطبيق ويب لإدارة المهام" } },
-  "experience": { "title": "الخبرة والتقدير", "intro": "سجل زمني عكسي للخبرات الهندسية والجوائز والقيادة المجتمعية.", "kinds": { "experience": "خبرة", "recognition": "تقدير", "leadership": "قيادة" }, "items": { "president": { "title": "رئيس / طالب هندسة", "organization": "نادي InnovXtech · EMSI طنجة", "description": "رئاسة النادي بالتوازي مع دراسة هندسة البرمجيات وتنفيذ أعمال أكاديمية." }, "merge": { "title": "جائزة مشاركة شرفية", "organization": "The Merge Hackathon 2026", "description": "اختير مشروع VoiceLegacy ضمن أفضل 20 مشروعاً عالمياً." }, "yazaki": { "title": "متدرب مهندس برمجيات", "organization": "Yazaki Morocco · هجين", "description": "تدريب صيفي ركز على البنية التحتية وتصميم البرمجيات في طنجة." }, "guidini": { "title": "الفائز بالمركز الثاني", "organization": "Hackathon IA & Villes Résilientes 2030", "description": "تقدير لمشروع Guidini، مرافِق للسياحة المحلية وفرص العمل." }, "petyplant": { "title": "الفائز بالمركز الأول", "organization": "Hackathon Vert · EMSI طنجة", "description": "قيادة فريق Thinkera بنظام ري ذكي ومنصة مجتمع نباتات مدعومة بالذكاء الاصطناعي." }, "lear": { "title": "متدرب مهندس برمجيات", "organization": "Lear Corporation · في الموقع", "description": "تدريب صيفي في الصيانة الوقائية وإصلاح الأنظمة." }, "happlant": { "title": "الفائز بالمركز الثاني", "organization": "مسابقة EMSI للابتكار", "description": "تقدير لنظام مراقبة النباتات والري التلقائي مع روبوت محادثة ذكي." }, "cyber": { "title": "منشط ورشات الأمن السيبراني", "organization": "نادي InnovXtech", "description": "تنظيم وتنشيط ورشات في الهندسة العكسية واختبار الاختراق والتشفير." } } },
-  "evidence": { "title": "دلائل هندسية", "intro": "مجالات العمل والشهادات المختارة التي تدعم سجل المشاريع.", "strengthsTitle": "مجالات العمل", "certificationsTitle": "شهادات مختارة", "strengths": { "frontend": { "title": "أنظمة الواجهة الأمامية", "description": "React وTypeScript وواجهات متجاوبة وتفاعلات متاحة للجميع." }, "backend": { "title": "خدمات الخلفية", "description": "Python وFastAPI وNode.js وتصميم واجهات API وPostgreSQL." }, "cloud": { "title": "التسليم والسحابة", "description": "Docker وAWS وSupabase وVercel ومسارات النشر." } }, "certifications": { "oracleDb": {"title": "Oracle Database Administration 2019 Certified Professional", "issuer": "Oracle · ديسمبر 2026"}, "oracleJava": {"title": "Oracle Certified Professional: Java SE 17 Developer", "issuer": "Oracle · أكتوبر 2026"}, "python": { "title": "Using Python to Access Web Data", "issuer": "University of Michigan · 2025" }, "softwareDesign": { "title": "Software Design and Project Management", "issuer": "Hong Kong University of Science and Technology · 2025" }, "cpp": { "title": "البرمجة كائنية التوجه بلغة C++", "issuer": "École Polytechnique Fédérale de Lausanne · 2025" }, "english": { "title": "EF SET English Certificate — C2 Proficient", "issuer": "EF SET · 2022" } } },
+  "nav": {
+    "home": "الرئيسية",
+    "primary": "التنقل الرئيسي",
+    "work": "المشاريع",
+    "experience": "المسار",
+    "evidence": "المهارات",
+    "cv": "السيرة الذاتية",
+    "contact": "تواصل",
+    "resume": "تحميل السيرة الذاتية",
+    "backToTop": "العودة إلى الأعلى",
+    "openMenu": "فتح القائمة",
+    "closeMenu": "إغلاق القائمة",
+    "skip": "الانتقال إلى المحتوى"
+  },
+  "languages": {
+    "en": "English",
+    "fr": "Français",
+    "ar": "العربية"
+  },
+  "hero": {
+    "availability": "أبحث عن تدريب نهاية الدراسة لعام 2027",
+    "role": "مطوّر تطبيقات متكاملة",
+    "description": "أطوّر واجهات برمجة التطبيقات بلغة Java وواجهات المستخدم باستخدام Angular. في شركتي Mubea وYazaki عملت على إدارة الإجازات ومتابعة الإنتاج.",
+    "workCta": "تصفّح المشاريع",
+    "cvCta": "السيرة الذاتية",
+    "socialLabel": "روابط التواصل والملفات المهنية",
+    "emailLabel": "راسل ياسر عبر البريد",
+    "githubLabel": "زيارة GitHub الخاص بياسر",
+    "linkedinLabel": "زيارة LinkedIn الخاص بياسر",
+    "portraitAlt": "صورة ياسر العمراني",
+    "portraitCaption": "المدرسة المغربية لعلوم المهندس · طنجة، المغرب"
+  },
+  "work": {
+    "title": "مشاريع مختارة",
+    "intro": "أطوّر أدوات تساعد الفرق على تحليل الأعطال ومراجعة طلبات التوظيف وفهم بيانات المستشعرات.",
+    "labels": {
+      "contribution": "مساهمتي",
+      "outcome": "النتيجة"
+    },
+    "repository": "عرض الكود على GitHub",
+    "techLabel": "التقنيات المستخدمة في {{project}}",
+    "repositoryFor": "فتح مستودع {{project}}",
+    "archiveTitle": "مشاريع أخرى",
+    "featured": {
+      "pulseops": {
+        "summary": "لوحة مراقبة تربط كل عطل بسجلّات التطبيقات المعنية.",
+        "contribution": "طوّرت استعادة جلسات Angular عبر Spring Boot، واختبرت تسجيل الخروج ودرّبت نموذجاً لتصنيف السجلات إلى أربع فئات.",
+        "outcome": "حقق النموذج متوسط Macro-F1 بلغ 90.46% في تحقق متقاطع من خمس طيات على 520 رسالة اصطناعية."
+      },
+      "recruitai": {
+        "summary": "منصة توظيف تقارن المهارات الواردة في ملفات PDF بمتطلبات الوظائف.",
+        "contribution": "أضفت مساراً في Jakarta EE لإعادة التحليل وربطت لوحة Angular بخدمة تحليل مكتوبة بلغة Python.",
+        "outcome": "يمكن لمسؤول التوظيف إعادة التقييم دون رفع السيرة من جديد، ويستمر احتساب النتيجة محلياً عند تعطل Gemini."
+      },
+      "tangerscope": {
+        "summary": "نظام يقارن بيانات محاكاة حركة السير والضوضاء وجودة الهواء في أربعة أحياء بطنجة.",
+        "contribution": "عالجت تدفقات المستشعرات عبر Kafka وSpark وحلّلت بيانات عام كامل باستخدام Spark SQL.",
+        "outcome": "تطابقت نتائج التقارير الشهرية الـ48 والموسمية الـ16 مع حساب مستقل في SQLite على 140,160 قراءة محاكاة."
+      }
+    },
+    "archive": {
+      "trauck": "إدارة الأسطول وتخطيط الرحلات وتسجيل الحوادث.",
+      "voicelegacy": "توليد الكلام بعدة لغات انطلاقاً من عينة صوتية قصيرة.",
+      "infraGuard": "رصد عيوب الطرق وتقدير تكاليف الإصلاح على مسار محاكى.",
+      "halfstep": "تمارين مباشرة تكشف أخطاء فهم الكسور لدى التلاميذ.",
+      "gapweek": "تقويم لمقارنة مواعيد الدفع واكتشاف العجز المحتمل في الرصيد.",
+      "petyplant": "نظام ريّ ذكي ومنصة مجتمعية للعناية بالنباتات.",
+      "wijha": "تخطيط الرحلات والبحث عن الفنادق ومتطلبات التأشيرات.",
+      "diablife": "لوحة لتتبع سكر الدم وسجل الوجبات.",
+      "mhealth": "خدمة Java لمتابعة المؤشرات الصحية.",
+      "happlant": "مراقبة النباتات والري الآلي مع مساعد محادثة.",
+      "guidini": "دليل سياحي لاكتشاف الأنشطة المحلية.",
+      "taskManager": "تطبيق ويب لتنظيم المهام."
+    },
+    "filterLabel": "تصفية المشاريع حسب المجال",
+    "filters": {
+      "all": "الكل",
+      "web": "الويب",
+      "ai": "الذكاء الاصطناعي",
+      "iot": "إنترنت الأشياء"
+    },
+    "chart": {
+      "title": "متوسط شهري محاكى",
+      "month": "شهر المحاكاة"
+    }
+  },
+  "experience": {
+    "title": "المسار المهني",
+    "intro": "ثلاث تجارب تدريب في صناعة السيارات، من صيانة المعدات إلى تطوير تطبيقات لفرق الإنتاج والموارد البشرية.",
+    "awards": "الجوائز",
+    "leadership": "الأنشطة والقيادة",
+    "items": {
+      "mubea": {
+        "organization": "Mubea",
+        "title": "متدرب في تطوير البرمجيات",
+        "period": "سبتمبر – ديسمبر 2026",
+        "description": "طوّرت تطبيق MubeAbsent باستخدام ASP.NET Core وSQLite لإدارة الموافقات واحتساب الإجازات بنصف يوم وعرض تقويم للفريق يحفظ خصوصية أسباب الغياب."
+      },
+      "yazaki": {
+        "organization": "Yazaki",
+        "title": "متدرب في هندسة البرمجيات",
+        "period": "يوليو – أغسطس 2025",
+        "description": "طوّرت تطبيق ويب بلوحات تفاعلية تتيح للفرق متابعة بيانات الإنتاج لحظياً."
+      },
+      "lear": {
+        "organization": "Lear Corporation",
+        "title": "متدرب في الصيانة",
+        "period": "2024",
+        "description": "شاركت في الصيانة الوقائية وإصلاح المعدات الصناعية المتصلة."
+      },
+      "merge": {
+        "organization": "The Merge Hackathon 2026",
+        "title": "VoiceLegacy · ضمن أفضل 20 مشروعاً عالمياً"
+      },
+      "agorai": {
+        "organization": "هاكاثون AgorAI",
+        "title": "VoiceLegacy · المركز الأول"
+      },
+      "petyplant": {
+        "organization": "الهاكاثون الأخضر",
+        "title": "PetyPlant · المركز الأول"
+      },
+      "happlant": {
+        "organization": "مسابقة الابتكار بالمدرسة المغربية لعلوم المهندس",
+        "title": "HapPlant · المركز الثاني"
+      },
+      "president": {
+        "organization": "InnovXTech · EMSI طنجة",
+        "title": "رئيس مختبر البحث والابتكار"
+      },
+      "loop": {
+        "organization": "LOOP",
+        "title": "مدرب سابق لمشاريع الذكاء الاصطناعي"
+      },
+      "cyber": {
+        "organization": "InnovXTech · 2024",
+        "title": "مشاركة في تنظيم ورشات الأمن السيبراني"
+      }
+    }
+  },
+  "evidence": {
+    "title": "المهارات والشهادات",
+    "intro": "أعمل أساساً باستخدام Java وSpring Boot وAngular، وأستخدم Python وSpark لتصنيف النصوص وتحليل البيانات.",
+    "strengthsTitle": "المهارات التقنية",
+    "certificationsTitle": "الشهادات والدورات",
+    "strengths": {
+      "backend": {
+        "title": "تطوير الخوادم",
+        "description": "Java, Spring Boot, Jakarta EE, C#, ASP.NET Core, PostgreSQL, Oracle Database"
+      },
+      "frontend": {
+        "title": "واجهات المستخدم",
+        "description": "Angular, TypeScript, React, JavaScript"
+      },
+      "data": {
+        "title": "البيانات والذكاء الاصطناعي",
+        "description": "Python, FastAPI, scikit-learn, OpenCV, Kafka, Spark SQL"
+      },
+      "delivery": {
+        "title": "الاختبار والتكامل",
+        "description": "JUnit, Maven, Jenkins, Docker, Git"
+      }
+    },
+    "certifications": {
+      "oracleDb": {
+        "title": "Oracle Database Administration 2019 Certified Professional",
+        "issuer": "Oracle · ديسمبر 2026"
+      },
+      "oracleJava": {
+        "title": "Oracle Certified Professional: Java SE 17 Developer",
+        "issuer": "Oracle · أكتوبر 2026"
+      },
+      "python": {
+        "title": "Using Python to Access Web Data",
+        "issuer": "University of Michigan · 2025"
+      },
+      "softwareDesign": {
+        "title": "Software Design and Project Management",
+        "issuer": "Hong Kong University of Science and Technology · 2025"
+      },
+      "cpp": {
+        "title": "البرمجة كائنية التوجه بلغة C++",
+        "issuer": "École Polytechnique Fédérale de Lausanne · 2025"
+      },
+      "english": {
+        "title": "EF SET English Certificate",
+        "issuer": "EF SET · 2022"
+      }
+    }
+  },
   "cv": {
     "title": "السيرة الذاتية",
-    "intro": "السجل الرسمي المستند إلى السيرة الذاتية القابلة للتحميل: الملف الشخصي والمهارات والخبرة والدراسة والشهادات واللغات.",
+    "intro": "حمّل سيرتي الذاتية في صفحة واحدة بالفرنسية أو الإنجليزية، أو اطبع النسخة المعروضة أدناه.",
     "documentLabel": "السيرة الذاتية لياسر العمراني",
-    "download": "تحميل ملف PDF",
-    "downloadPending": "لم يُنشر ملف PDF بعد — استخدم الطباعة / الحفظ كـ PDF",
-    "print": "طباعة / حفظ كـ PDF",
+    "download": {
+      "fr": "السيرة بالفرنسية (PDF)",
+      "en": "السيرة بالإنجليزية (PDF)"
+    },
+    "print": "طباعة السيرة الذاتية",
     "location": "طنجة، المغرب",
-    "role": "طالب هندسة المعلوماتية والشبكات",
-    "profileTitle": "الملف الشخصي",
-    "summary": "أدرس في السنة الأخيرة من هندسة المعلوميات والشبكات بالمدرسة المغربية لعلوم المهندس بطنجة. حصلت على شهادتين من Oracle في تطوير تطبيقات Java SE 17 وإدارة قواعد البيانات. أبحث عن تدريب نهاية الدراسة في تطوير البرمجيات بالمغرب.",
+    "role": "مطوّر تطبيقات متكاملة · Java وAngular",
+    "summary": "طالب في السنة الأخيرة من سلك الهندسة في المدرسة المغربية لعلوم المهندس بطنجة، أبحث عن تدريب نهاية الدراسة لعام 2027. أنجزت ثلاثة تداريب في قطاع السيارات وحصلت على شهادتين مهنيتين من Oracle.",
     "skillsTitle": "المهارات الأساسية",
-    "experienceTitle": "الخبرة والعمل الجمعوي",
+    "experienceTitle": "التداريب",
     "educationTitle": "الدراسة",
-    "awardsTitle": "الجوائز",
     "certificationsTitle": "الشهادات",
     "languagesTitle": "اللغات",
-    "softSkillsTitle": "المهارات الشخصية",
-    "footnote": "السيرة الذاتية الكاملة والمحدثة متاحة للتحميل بصيغة PDF في أعلى هذا القسم.",
-    "toolbox": { "backend": "تطوير الخلفية", "frontend": "تطوير الواجهة", "data": "البيانات والذكاء الاصطناعي", "tools": "قواعد البيانات والأدوات" },
-    "education": { "items": {
-      "engineering": { "title": "هندسة المعلوماتية والشبكات", "organization": "EMSI — طنجة", "period": "01/2024 — حتى الآن" },
-      "prepa": { "title": "الأقسام التحضيرية المدمجة", "organization": "EMSI — طنجة", "period": "01/2022 — 01/2024" },
-      "bac": { "title": "باكالوريا علوم فيزيائية", "organization": "ثانوية عبد الخالق الطريس", "period": "01/2021 — 01/2022" }
-    } },
-    "languages": { "arabic": "العربية", "french": "الفرنسية", "english": "الإنجليزية" },
-    "languageLevels": { "native": "لغة أم", "b2": "متوسط متقدم (B2)", "c1": "متقدم (C1)" },
-    "softSkills": { "problemSolving": "حل المشكلات", "teamwork": "العمل الجماعي", "adaptability": "المرونة والتعلم" }
+    "toolbox": {
+      "backend": "تطوير الخلفية",
+      "frontend": "تطوير الواجهة",
+      "data": "البيانات والذكاء الاصطناعي",
+      "tools": "قواعد البيانات والأدوات"
+    },
+    "education": {
+      "items": {
+        "engineering": {
+          "title": "هندسة المعلوماتية والشبكات",
+          "organization": "EMSI — طنجة",
+          "period": "2024 – 2027 (متوقع)"
+        },
+        "prepa": {
+          "title": "الأقسام التحضيرية المدمجة",
+          "organization": "EMSI — طنجة",
+          "period": "2022 – 2024"
+        }
+      }
+    },
+    "languages": {
+      "arabic": "العربية",
+      "french": "الفرنسية",
+      "english": "الإنجليزية"
+    },
+    "languageLevels": {
+      "native": "لغة أم",
+      "b2": "متوسط متقدم (B2)",
+      "c1": "C1 · EF SET"
+    },
+    "projects": {
+      "pulseops": "مراقبة الأعطال وتصنيف السجلات بمتوسط Macro-F1 بلغ 90.46% على 520 رسالة اصطناعية.",
+      "recruitai": "إدارة طلبات التوظيف وتحليل السير الذاتية باستخدام Gemini وتقييم محلي بديل.",
+      "trauck": "إدارة الأسطول وخطط التحميل والحوادث.",
+      "tangerscope": "تحليل 140,160 قراءة محاكاة باستخدام Spark SQL.",
+      "voicelegacy": "توليد الكلام بعدة لغات، والمركز الأول في AgorAI وضمن أفضل 20 مشروعاً في The Merge لعام 2026.",
+      "infraGuard": "كشف عيوب الطرق وتقدير تكاليف الإصلاح."
+    }
   },
-  "contact": { "title": "لنصنع شيئاً مفيداً.", "description": "متاح لفرص full-stack والنقاشات التقنية والعمل التعاوني على المنتجات.", "email": "البريد الإلكتروني", "cv": "السيرة الذاتية" }, "footer": "© {{year}} ياسر العمراني"
+  "contact": {
+    "title": "تواصل معي",
+    "description": "أبحث عن تدريب نهاية الدراسة في تطوير البرمجيات لعام 2027. يمكنك التواصل معي بالبريد الإلكتروني أو عبر LinkedIn.",
+    "email": "البريد الإلكتروني",
+    "cv": "السيرة الذاتية"
+  },
+  "footer": "© {{year}} ياسر العمراني"
 }

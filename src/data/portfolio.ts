@@ -1,29 +1,9 @@
-export type FeaturedProject = {
-  id: 'voicelegacy' | 'petyplant' | 'wijha';
-  title: string;
-  stack: string[];
-  repository?: string;
-  demo?: string;
-  image?: string;
-  imageAltKey: string;
-};
-
-export type ArchiveProject = {
-  id: 'diablife' | 'mhealth' | 'happlant' | 'guidini' | 'infraGuard' | 'taskManager';
-  title: string;
-  stack: string[];
-  repository?: string;
-  demo?: string;
-};
-
-export type ExperienceItem = { id: string; period: string; kind: 'experience' | 'recognition' | 'leadership' };
-
 export const profile = {
   name: 'Yassir Amrani',
   firstName: 'Yassir',
   surname: 'AMRANI',
   email: 'amraniyassir04@gmail.com',
-  phone: '+212 771017007',
+  phone: '+212 771 017 007',
   phoneHref: 'tel:+212771017007',
   location: 'Tangier, Morocco',
   portfolio: 'https://yassiramrani.xyz',
@@ -32,62 +12,71 @@ export const profile = {
   githubHandle: 'github.com/yassiramrani',
   linkedin: 'https://www.linkedin.com/in/yaamrani/',
   linkedinHandle: 'linkedin.com/in/yaamrani',
-  resumeUrl: '/Yassir-Amrani-CV.pdf',
-  resumeFileName: 'Yassir-Amrani-CV.pdf',
 };
 
-export const featuredProjects: FeaturedProject[] = [
-  { id: 'voicelegacy', title: 'VoiceLegacy', stack: ['React', 'FastAPI', 'Python', 'AI/ML'], repository: 'https://github.com/yassiramrani/VoiceLegacy', imageAltKey: 'work.featured.voicelegacy.imageAlt' },
-  { id: 'petyplant', title: 'PetyPlant', stack: ['AI', 'IoT', 'GreenTech', 'Hackathon'], imageAltKey: 'work.featured.petyplant.imageAlt' },
-  { id: 'wijha', title: 'Wijha', stack: ['Laravel', 'Tailwind CSS', 'MySQL', 'JavaScript'], imageAltKey: 'work.featured.wijha.imageAlt' },
+// Keep the original French URL valid for existing bookmarks and applications.
+export const resumes = [
+  { language: 'fr', url: '/Yassir-Amrani-CV.pdf', filename: 'Yassir-Amrani-CV-FR.pdf' },
+  { language: 'en', url: '/Yassir-Amrani-CV-EN.pdf', filename: 'Yassir-Amrani-CV-EN.pdf' },
+] as const;
+export type Resume = typeof resumes[number];
+
+type Project = {
+  id: string;
+  title: string;
+  stack: string[];
+  repository?: string;
+};
+
+export const featuredProjects: Project[] = [
+  { id: 'pulseops', title: 'PulseOps', stack: ['Java 21', 'Spring Boot', 'Angular', 'scikit-learn'] },
+  { id: 'recruitai', title: 'RecruitAI', stack: ['Jakarta EE', 'Angular', 'FastAPI', 'Gemini'], repository: 'https://github.com/yassiramrani/CV_project_JEE' },
+  { id: 'tangerscope', title: 'TangerScope', stack: ['Kafka', 'Spark SQL', 'HDFS', 'Hive'] },
 ];
+
+export const categories = ['all', 'web', 'ai', 'iot'] as const;
+export type Category = typeof categories[number];
+type ArchiveProject = Project & { category: Exclude<Category, 'all'> };
 
 export const archiveProjects: ArchiveProject[] = [
-  { id: 'diablife', title: 'DiaBLife', stack: ['React', 'Machine Learning'], repository: 'https://github.com/yassiramrani/DIABLIFE' },
-  { id: 'mhealth', title: 'mHealth', stack: ['Java', 'Backend', 'HealthTech'], repository: 'https://github.com/yassiramrani/mhealth' },
-  { id: 'happlant', title: 'HapPlant', stack: ['IoT', 'AI Chatbot', 'Innovation'] },
-  { id: 'guidini', title: 'Guidini', stack: ['React', 'Tourism', 'Hackathon'] },
-  { id: 'infraGuard', title: 'Infra Guard', stack: ['HTML', 'CSS', 'Security'], repository: 'https://github.com/yassiramrani/infra_guard_part1' },
-  { id: 'taskManager', title: 'Task Manager', stack: ['HTML', 'Web Development'], repository: 'https://github.com/yassiramrani/taskmanager-web' },
+  { id: 'trauck', title: 'TrAuck', category: 'web', stack: ['C#', 'ASP.NET Core', 'MediatR'], repository: 'https://github.com/yassine-20042004/pfa_trauck' },
+  { id: 'voicelegacy', title: 'VoiceLegacy', category: 'ai', stack: ['React', 'FastAPI', 'Coqui XTTS v2'] },
+  { id: 'infraGuard', title: 'InfraGuard', category: 'ai', stack: ['YOLOv8', 'OpenCV', 'Folium'], repository: 'https://github.com/yassiramrani/infra_guard_part1' },
+  { id: 'halfstep', title: 'Halfstep', category: 'web', stack: ['Node.js', 'JavaScript'], repository: 'https://github.com/yassiramrani/halfstep' },
+  { id: 'gapweek', title: 'GapWeek', category: 'web', stack: ['JavaScript', 'CSS'], repository: 'https://github.com/yassiramrani/gapweek' },
+  { id: 'petyplant', title: 'PetyPlant', category: 'iot', stack: ['IoT', 'AI'] },
+  { id: 'wijha', title: 'Wijha', category: 'web', stack: ['Laravel', 'Tailwind CSS', 'MySQL'] },
+  { id: 'diablife', title: 'DiaBLife', category: 'web', stack: ['React', 'JavaScript'], repository: 'https://github.com/yassiramrani/DIABLIFE' },
+  { id: 'mhealth', title: 'mHealth', category: 'web', stack: ['Java'], repository: 'https://github.com/yassiramrani/mhealth' },
+  { id: 'happlant', title: 'HapPlant', category: 'iot', stack: ['IoT', 'AI'] },
+  { id: 'guidini', title: 'Guidini', category: 'web', stack: ['React'] },
+  { id: 'taskManager', title: 'Task Manager', category: 'web', stack: ['HTML', 'CSS'], repository: 'https://github.com/yassiramrani/taskmanager-web' },
 ];
 
-export const experienceItems: ExperienceItem[] = [
-  { id: 'president', period: '2026 — Present', kind: 'leadership' },
-  { id: 'merge', period: '2026', kind: 'recognition' },
-  { id: 'yazaki', period: 'Jul 2025 — Aug 2025', kind: 'experience' },
-  { id: 'guidini', period: 'Recent', kind: 'recognition' },
-  { id: 'petyplant', period: 'Dec 2024', kind: 'recognition' },
-  { id: 'lear', period: 'Jul 2024 — Aug 2024', kind: 'experience' },
-  { id: 'happlant', period: 'Jul 2024', kind: 'recognition' },
-  { id: 'cyber', period: '2024', kind: 'leadership' },
+export const cvProjects = [
+  ...featuredProjects,
+  ...archiveProjects.filter(({ id }) => ['trauck', 'voicelegacy', 'infraGuard'].includes(id)),
 ];
 
-export type ToolboxGroup = { id: 'backend' | 'frontend' | 'data' | 'tools'; items: string[] };
+export const internships = ['mubea', 'yazaki', 'lear'] as const;
+export const highlights = {
+  awards: ['merge', 'agorai', 'petyplant', 'happlant'],
+  leadership: ['president', 'loop', 'cyber'],
+} as const;
 
-export const strengthIds = ['frontend', 'backend', 'cloud'] as const;
-export const certificationIds = ['oracleDb', 'oracleJava', 'python', 'softwareDesign', 'cpp', 'english'] as const;
+export const strengthIds = ['backend', 'frontend', 'data', 'delivery'] as const;
+export const certificationIds = ['oracleJava', 'oracleDb', 'python', 'softwareDesign', 'cpp', 'english'] as const;
 
-/** Dated roles kept on the CV record itself; recognitions are listed separately as awards. */
-export const cvRecordItems = experienceItems.filter((item) => item.kind !== 'recognition');
-export const cvAwardItems = experienceItems.filter((item) => item.kind === 'recognition');
-
-/**
- * Core skills from the published CV.
- * Where the PDF and the older site copy disagree, these CV-scoped values follow the PDF.
- */
-export const cvToolbox: ToolboxGroup[] = [
-  { id: 'backend', items: ['Java SE 17', 'Jakarta EE', 'Spring Boot', 'Node.js', 'PHP', 'Laravel', 'Python', 'FastAPI'] },
-  { id: 'frontend', items: ['JavaScript', 'TypeScript', 'Angular', 'React', 'MERN Stack'] },
-  { id: 'data', items: ['TensorFlow', 'NLP', 'Coqui TTS'] },
-  { id: 'tools', items: ['Oracle Database', 'MySQL', 'PostgreSQL', 'MongoDB', 'Supabase', 'Prisma ORM', 'Git', 'Jira'] },
+export const cvToolbox = [
+  { id: 'backend', items: ['Java', 'Spring Boot', 'Jakarta EE', 'C#', 'ASP.NET Core', 'FastAPI', 'Node.js'] },
+  { id: 'frontend', items: ['Angular', 'React', 'TypeScript', 'JavaScript'] },
+  { id: 'data', items: ['Python', 'scikit-learn', 'OpenCV', 'Kafka', 'Spark SQL'] },
+  { id: 'tools', items: ['PostgreSQL', 'Oracle', 'MySQL', 'MongoDB', 'SQLite', 'Git', 'Docker', 'Jenkins'] },
 ];
 
-export const cvEducation = ['engineering', 'prepa', 'bac'] as const;
-
-export const cvLanguages: { id: 'french' | 'english' | 'arabic'; level: 'b2' | 'c1' | 'native' }[] = [
+export const cvEducation = ['engineering', 'prepa'] as const;
+export const cvLanguages = [
+  { id: 'arabic', level: 'native' },
   { id: 'french', level: 'b2' },
   { id: 'english', level: 'c1' },
-  { id: 'arabic', level: 'native' },
-];
-
-export const cvSoftSkills = ['problemSolving', 'teamwork', 'adaptability'] as const;
+] as const;
