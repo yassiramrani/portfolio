@@ -181,7 +181,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--focus); outline
 /* The CV is the printable artefact: hide the surrounding dossier and print the sheet alone. */
 @media print {
   @page { size: A4; margin: 11mm; }
-  html, body { background: white; color: #141516; }
+  :root, body, .cv-document { background: white; color: #141516; }
   .site-header, .skip-link, main > section:not(.cv-section), .cv-section .section-intro, .cv-actions { display: none !important; }
   .section-shell.cv-section { background: white; border: 0; padding: 0 !important; }
   .cv-section .layout-grid { width: 100%; }
@@ -209,6 +209,8 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--focus); outline
   .cv-language-list li { padding-bottom: 1.25mm; font-size: 9pt; }
   .cv-language-level, .cv-period, .cv-toolbox dd { font-size: 8.7pt; line-height: 1.45; }
   .cv-document :is(p, dd, span, em, a) { color: #303536; }
+  :lang(ar) .cv-document { font-family: Tahoma, Arial, sans-serif; }
+  :lang(ar) .cv-document :is(.cv-period, .cv-role, .cv-contact, .cv-block h4, .cv-language-level, em) { font-family: inherit; letter-spacing: normal; }
   .cv-block { break-inside: avoid; }
   a { text-decoration: none; }
 }
